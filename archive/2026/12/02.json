@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "source": "hazur_sahib",
+  "shabad_ids": [
+    "3DL"
+  ],
+  "sggs": {
+    "shabad_ids": [
+      "3DL"
+    ],
+    "line_ids": [
+      "EQ71",
+      "LKR6",
+      "XFJ3",
+      "X0NA",
+      "CGYP",
+      "GWDF",
+      "5G5C",
+      "YQ03",
+      "2AXL",
+      "WN02",
+      "X1UD",
+      "GHG4",
+      "F7FX",
+      "M7U9",
+      "ETGG",
+      "RUN0",
+      "VEQY",
+      "V4B1"
+    ],
+    "confidence": "high",
+    "score": 0.995,
+    "margin": 0.435,
+    "ang": 677,
+    "ang_delta": 0,
+    "counters": [
+      1,
+      1,
+      2,
+      3,
+      4,
+      24
+    ]
+  },
+  "dsg": null,
+  "corpus": {
+    "name": "@shabados/database",
+    "version": "4.8.7"
+  }
+}
