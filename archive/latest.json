@@ -1,66 +1,46 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "hazur_sahib",
   "shabad_ids": [
-    "3DL"
+    "JCV"
   ],
   "sggs": {
     "shabad_ids": [
-      "3DL"
+      "JCV"
     ],
     "line_ids": [
-      "EQ71",
-      "LKR6",
-      "XFJ3",
-      "X0NA",
-      "CGYP",
-      "GWDF",
-      "5G5C",
-      "YQ03",
-      "2AXL",
-      "WN02",
-      "X1UD",
-      "GHG4",
-      "F7FX",
-      "M7U9",
-      "ETGG",
-      "RUN0",
-      "VEQY",
-      "V4B1"
+      "HKT0",
+      "J6L9",
+      "6P4H",
+      "7XAX",
+      "L17R",
+      "VH9M",
+      "U1RV",
+      "07KP",
+      "JY2L",
+      "W4FF",
+      "58G5",
+      "30UC",
+      "GPNW",
+      "3UKF",
+      "UUYY",
+      "PDS2",
+      "ZJJD",
+      "ERSH"
     ],
     "confidence": "high",
-    "score": 0.995,
-    "margin": 0.435,
-    "ang": 677,
+    "score": 1,
+    "margin": 0.339,
+    "ang": 723,
     "ang_delta": 0,
     "counters": [
       1,
-      1,
       2,
       3,
-      4,
-      24
+      4
     ]
   },
-  "dsg": {
-    "shabad_ids": [
-      "JTF"
-    ],
-    "line_ids": [
-      "F225",
-      "NMMH",
-      "7YR9",
-      "CVB1"
-    ],
-    "confidence": "high",
-    "score": 0.913,
-    "margin": 0.569,
-    "ang": 470,
-    "ang_delta": 4,
-    "counters": [
-      1688
-    ]
-  },
+  "dsg": null,
   "corpus": {
     "name": "@shabados/database",
     "version": "4.8.7"
