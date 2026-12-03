@@ -40,7 +40,19 @@
       4
     ]
   },
-  "dsg": null,
+  "dsg": {
+    "shabad_ids": [],
+    "line_ids": [],
+    "confidence": "low",
+    "score": 1,
+    "margin": 0.24,
+    "ang": 587,
+    "ang_delta": 14,
+    "counters": [
+      219,
+      220
+    ]
+  },
   "corpus": {
     "name": "@shabados/database",
     "version": "4.8.7"
