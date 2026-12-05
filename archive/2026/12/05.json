@@ -32,7 +32,25 @@
       4
     ]
   },
-  "dsg": null,
+  "dsg": {
+    "shabad_ids": [
+      "5JU"
+    ],
+    "line_ids": [
+      "VKZU",
+      "QUJA",
+      "Z09P",
+      "59F8"
+    ],
+    "confidence": "high",
+    "score": 0.97,
+    "margin": 0.541,
+    "ang": 478,
+    "ang_delta": 4,
+    "counters": [
+      1768
+    ]
+  },
   "corpus": {
     "name": "@shabados/database",
     "version": "4.8.7"
