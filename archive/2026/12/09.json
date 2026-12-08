@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "source": "hazur_sahib",
+  "shabad_ids": [
+    "C8P"
+  ],
+  "sggs": {
+    "shabad_ids": [
+      "C8P"
+    ],
+    "line_ids": [
+      "9DG6",
+      "WQT9",
+      "LP72",
+      "8M45",
+      "BK2G",
+      "C4KH"
+    ],
+    "confidence": "high",
+    "score": 1,
+    "margin": 0.487,
+    "ang": 702,
+    "ang_delta": 0,
+    "counters": [
+      1,
+      1,
+      2,
+      12
+    ]
+  },
+  "dsg": null,
+  "corpus": {
+    "name": "@shabados/database",
+    "version": "4.8.7"
+  }
+}
