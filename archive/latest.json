@@ -1,61 +1,37 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "hazur_sahib",
   "shabad_ids": [
-    "0G7"
+    "WWY"
   ],
   "sggs": {
     "shabad_ids": [
-      "0G7"
+      "WWY"
     ],
     "line_ids": [
-      "EZWV",
-      "R3QT",
-      "5Y8Q",
-      "8XXB",
-      "BC3N",
-      "XVN9",
-      "BYV8",
-      "FGUH",
-      "5UQV",
-      "078Q"
+      "T644",
+      "KW2N",
+      "UG0A",
+      "K1PR",
+      "C5WH",
+      "FBFT",
+      "FS81",
+      "U6SV",
+      "MZFX",
+      "3AM2"
     ],
     "confidence": "high",
     "score": 1,
-    "margin": 0.524,
-    "ang": 677,
+    "margin": 0.44,
+    "ang": 627,
     "ang_delta": 0,
     "counters": [
       1,
       2,
-      3,
-      4,
-      27
+      77
     ]
   },
-  "dsg": {
-    "shabad_ids": [
-      "F9V",
-      "WAE"
-    ],
-    "line_ids": [
-      "ZLT2",
-      "HWZX",
-      "RA73",
-      "KB1L",
-      "EH74",
-      "U0E9"
-    ],
-    "confidence": "high",
-    "score": 0.974,
-    "margin": 0.491,
-    "ang": 433,
-    "ang_delta": 1,
-    "counters": [
-      1353,
-      1354
-    ]
-  },
+  "dsg": null,
   "corpus": {
     "name": "@shabados/database",
     "version": "4.8.7"
