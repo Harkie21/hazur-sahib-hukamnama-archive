@@ -1,53 +1,50 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "source": "hazur_sahib",
   "shabad_ids": [
-    "WWY"
+    "5V8"
   ],
   "sggs": {
     "shabad_ids": [
-      "WWY"
+      "5V8"
     ],
     "line_ids": [
-      "T644",
-      "KW2N",
-      "UG0A",
-      "K1PR",
-      "C5WH",
-      "FBFT",
-      "FS81",
-      "U6SV",
-      "MZFX",
-      "3AM2"
+      "NCR5",
+      "TA6L",
+      "KMMW",
+      "TMKW",
+      "8U45",
+      "D3CL"
     ],
     "confidence": "high",
     "score": 1,
-    "margin": 0.44,
-    "ang": 627,
+    "margin": 0.562,
+    "ang": 702,
     "ang_delta": 0,
     "counters": [
       1,
+      1,
       2,
-      77
+      13
     ]
   },
   "dsg": {
     "shabad_ids": [
-      "NWL"
+      "4BX"
     ],
     "line_ids": [
-      "4QMZ",
-      "XKYU",
-      "2ZHY",
-      "NWUQ"
+      "GK1K",
+      "1M48",
+      "1SX7",
+      "2C4D"
     ],
     "confidence": "high",
-    "score": 0.986,
-    "margin": 0.458,
-    "ang": 483,
-    "ang_delta": 6,
+    "score": 0.976,
+    "margin": 0.533,
+    "ang": 487,
+    "ang_delta": 8,
     "counters": [
-      1799
+      1829
     ]
   },
   "corpus": {
