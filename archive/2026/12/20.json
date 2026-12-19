@@ -27,7 +27,29 @@
       44
     ]
   },
-  "dsg": null,
+  "dsg": {
+    "shabad_ids": [
+      "WNJ",
+      "RWU"
+    ],
+    "line_ids": [
+      "6KV9",
+      "USYY",
+      "7AAU",
+      "JDDP",
+      "JMDD",
+      "AG3L"
+    ],
+    "confidence": "high",
+    "score": 0.959,
+    "margin": 0.577,
+    "ang": 488,
+    "ang_delta": 7,
+    "counters": [
+      1842,
+      1843
+    ]
+  },
   "corpus": {
     "name": "@shabados/database",
     "version": "4.8.7"
