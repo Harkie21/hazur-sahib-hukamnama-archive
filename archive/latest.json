@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "source": "hazur_sahib",
   "shabad_ids": [
     "B69"
@@ -30,21 +30,21 @@
   },
   "dsg": {
     "shabad_ids": [
-      "0AS"
+      "H7C"
     ],
     "line_ids": [
-      "S6NY",
-      "CWD8",
-      "JC9K",
-      "B3UD"
+      "RM1G",
+      "ZBA0",
+      "LQVZ",
+      "RWQ7"
     ],
     "confidence": "high",
-    "score": 0.991,
-    "margin": 0.502,
-    "ang": 439,
-    "ang_delta": 2,
+    "score": 0.919,
+    "margin": 0.493,
+    "ang": 477,
+    "ang_delta": 5,
     "counters": [
-      1407
+      1753
     ]
   },
   "corpus": {
