@@ -36,7 +36,26 @@
       14
     ]
   },
-  "dsg": null,
+  "dsg": {
+    "shabad_ids": [
+      "CDY"
+    ],
+    "line_ids": [
+      "8U16",
+      "EC5Y",
+      "Z8S6",
+      "Z1GA"
+    ],
+    "confidence": "high",
+    "score": 0.914,
+    "margin": 0.51,
+    "ang": 449,
+    "ang_delta": 2,
+    "counters": [
+      1501,
+      1502
+    ]
+  },
   "corpus": {
     "name": "@shabados/database",
     "version": "4.8.7"
