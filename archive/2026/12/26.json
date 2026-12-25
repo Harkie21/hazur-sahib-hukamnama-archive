@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-26",
+  "source": "hazur_sahib",
+  "shabad_ids": [
+    "MT2"
+  ],
+  "sggs": {
+    "shabad_ids": [
+      "MT2"
+    ],
+    "line_ids": [
+      "Y2FU",
+      "TEAZ",
+      "VMSX",
+      "5W2D",
+      "YYN1",
+      "UFZN",
+      "8R0E",
+      "3XC5",
+      "QTP7",
+      "AMJ3"
+    ],
+    "confidence": "high",
+    "score": 1,
+    "margin": 0.391,
+    "ang": 628,
+    "ang_delta": 0,
+    "counters": [
+      1,
+      2,
+      78
+    ]
+  },
+  "dsg": null,
+  "corpus": {
+    "name": "@shabados/database",
+    "version": "4.8.7"
+  }
+}
